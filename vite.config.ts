@@ -3,13 +3,14 @@ import path from 'path'
 import tailwindcss from '@tailwindcss/vite'
 import react from '@vitejs/plugin-react'
 
-
-function figmaAssetResolver() {
+// Rename this function to your project name
+function myProjectAssetResolver() {  // 
   return {
-    name: 'figma-asset-resolver',
+    name: 'my-project-asset-resolver',  // Changed plugin name
     resolveId(id) {
-      if (id.startsWith('figma:asset/')) {
-        const filename = id.replace('figma:asset/', '')
+      // Change the prefix to your project name
+      if (id.startsWith('myproject:asset/')) {  
+        const filename = id.replace('myproject:asset/', '')  // Changed prefix
         return path.resolve(__dirname, 'src/assets', filename)
       }
     },
@@ -18,7 +19,7 @@ function figmaAssetResolver() {
 
 export default defineConfig({
   plugins: [
-    figmaAssetResolver(),
+    myProjectAssetResolver(),  // Changed function name
     // The React and Tailwind plugins are both required for Make, even if
     // Tailwind is not being actively used – do not remove them
     react(),
