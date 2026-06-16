@@ -565,7 +565,7 @@ export default function App() {
                   <Sparkles size={15} className="text-white" />
                 </div>
                 <span className="text-foreground font-semibold text-lg tracking-tight" style={{ fontFamily: "var(--font-display)" }}>
-                  Vizzy
+                  ArtifexiaAI
                 </span>
               </div>
               <button
